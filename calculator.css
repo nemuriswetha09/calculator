@@ -1,0 +1,26 @@
+#calculator{
+    border :1px solid black;
+    width: 200px;
+    padding:20px;
+    margin-left:500px;
+    margin-top:50px;
+    background-color:darkgray;
+}
+#heading{
+    margin-left:530px;
+    margin-top:50px;
+}
+#display{
+  height: 35px;
+  margin :10px;
+}
+.button-container{
+    margin:10px;
+}
+.button{
+    height:50px;
+    width:50px;
+    margin:3px;
+    color:black;
+    background-color:lightslategray;
+}
